@@ -1,0 +1,27 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "witchery2:block/witch_cauldron_base"
+      }
+    },
+    {
+      "when": { "level": "1" },
+      "apply": {
+        "model": "witchery2:block/witch_cauldron_level1"
+      }
+    },
+    {
+      "when": { "level": "2" },
+      "apply": {
+        "model": "witchery2:block/witch_cauldron_level2"
+      }
+    },
+    {
+      "when": { "level": "3" },
+      "apply": {
+        "model": "witchery2:block/witch_cauldron_level3"
+      }
+    }
+  ]
+}
