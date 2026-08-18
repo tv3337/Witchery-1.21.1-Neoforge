@@ -1,5 +1,7 @@
 package net.tv337.witchery;
 
+import net.tv337.witchery.item.ModCreativeModeTabs;
+import net.tv337.witchery.item.ModItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -30,6 +32,13 @@ public class Witchery {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
+
+        //Creative Mode Tab
+        ModCreativeModeTabs.register(modEventBus);
+
+
+        //register Items
+        ModItems.register(modEventBus);
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (ExampleMod) to respond directly to events.
